@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: GET /applications returns existing record,HTTP 200; count is 1,Test run did not complete; see validation-evidence.txt,NOT VERIFIED,validation-evidence.txt
+T02,Missing/empty input: POST /applications with {},HTTP 400 and missing-fields message,Test run did not complete; see validation-evidence.txt,NOT VERIFIED,validation-evidence.txt
+T03,Constraint violation: POST with status=unknown,HTTP 400 and invalid-status message,Test run did not complete; see validation-evidence.txt,NOT VERIFIED,validation-evidence.txt
